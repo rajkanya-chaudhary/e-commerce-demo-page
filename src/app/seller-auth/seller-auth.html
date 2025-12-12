@@ -1,0 +1,28 @@
+<!-- <div class="seller-auth">
+   <div class="signup">
+    <h1>Seller Sign-Up</h1>
+    <form class="common-form">
+         <input class="form-input" type="text" placeholder="Enter Name"/> 
+        <input #sellerSignUp="ngForm" (ngSubmit)="signUp(sellerSignUp.value)"  class="form-input" type="text" placeholder="Enter Name"/> 
+        <input class="form-input" type="password" placeholder="Enter Password"/>
+        <input class="form-input" type="text" placeholder="Enter Email"/>
+        <button class="form-button">Sign-Up</button>
+
+    </form>
+
+   </div>
+</div> -->
+<div class="seller-auth">
+  <div class="signup">
+    <h1>Seller Sign-Up</h1>
+
+    <form #sellerSignUp="ngForm" (ngSubmit)="signUp(sellerSignUp.value)" class="common-form">
+      <input class="form-input" type="text" name="name" ngModel placeholder="Enter Name" />
+      <input class="form-input" type="password" name="password" ngModel placeholder="Enter Password" />
+      <input class="form-input" type="text" name="email" ngModel placeholder="Enter Email" />
+      <button class="form-button" type="submit">Sign-Up</button>
+    </form>
+
+  </div>
+</div>
+

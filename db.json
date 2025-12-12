@@ -1,0 +1,22 @@
+{
+  "seller": [
+    {
+      "id": "533b",
+      "name": "dimpalchuadhary",
+      "email": "dimpal18@gmai.com",
+      "password": "abc@123"
+    },
+    {
+      "id": "23e0",
+      "name": "Amar chaudhary",
+      "email": "amr@seller.com",
+      "password": "abc@123"
+    },
+    {
+      "id": "fd04",
+      "name": "Rajkanya chaudhary",
+      "email": "rajkanya@seller.com",
+      "password": "abc@123"
+    }
+  ]
+}
